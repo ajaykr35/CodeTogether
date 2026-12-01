@@ -76,6 +76,7 @@ function FormInput({
   placeholder,
   autoComplete,
   icon, // optional: "mail", "lock" ya "user"
+  mono, // optional: true ho to code jaisa (monospace) font
 }) {
   // Password dikhana hai ya chhupana, ye yaad rakhne ke liye
   const [showPassword, setShowPassword] = useState(false);
@@ -89,6 +90,7 @@ function FormInput({
   if (error) inputClass += " input-error";
   if (icon) inputClass += " has-icon";
   if (isPassword) inputClass += " has-toggle";
+  if (mono) inputClass += " input-mono";
 
   return (
     <div className="form-group">

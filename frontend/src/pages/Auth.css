@@ -507,3 +507,10 @@
   opacity: 0.7;
   cursor: not-allowed;
 }
+
+/* Room ID aur code ke input: monospace font, taaki O (letter) aur 0 (zero) alag dikhein */
+.input-mono {
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 16px;
+  letter-spacing: 0.12em;
+}
